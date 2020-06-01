@@ -1,4 +1,4 @@
-Welcome the BabylonJS Editor v4.0.0-beta version!
+Welcome to the BabylonJS Editor v4.0.0-beta version!
 All downloads are available in this page. For the beta tests, feel free to create issues when you encounter a bug, want to suggest new features or simply improve an existing feature.
 
 # Beta downloads
