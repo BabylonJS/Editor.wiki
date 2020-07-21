@@ -6,6 +6,7 @@ Documentation is still WIP and is available here: https://github.com/BabylonJS/E
 # Beta downloads
 * **v4.0.0-beta.3**
   * Win32 - [download](http://editor.babylonjs.com/electron/4.0.0/BabylonJS%20Editor%20Setup%204.0.0-beta.3.exe)
+  * MacOS - [download](http://editor.babylonjs.com/electron/4.0.0/BabylonJS%20Editor-4.0.0-beta.3.dmg)
   * Linux - [download](http://editor.babylonjs.com/electron/4.0.0/BabylonJS%20Editor-4.0.0-beta.3.AppImage)
 
 * **v4.0.0-beta.2**
