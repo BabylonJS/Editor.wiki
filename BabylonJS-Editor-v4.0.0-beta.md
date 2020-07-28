@@ -4,7 +4,7 @@ All downloads are available in this page. For the beta tests, feel free to creat
 Documentation is still WIP and is available here: https://github.com/BabylonJS/Editor/blob/release/4.0.0/doc/00%20-%20welcome/doc.md
 
 # Beta downloads
-* **v4.0.0-beta.3**
+* **v4.0.0-beta.4**
   * Win32 - [download](http://editor.babylonjs.com/electron/4.0.0/BabylonJS%20Editor%20Setup%204.0.0-beta.4.exe)
   * MacOS - [download](http://editor.babylonjs.com/electron/4.0.0/BabylonJS%20Editor-4.0.0-beta.4.dmg)
   * Linux - [download](http://editor.babylonjs.com/electron/4.0.0/BabylonJS%20Editor-4.0.0-beta.4.AppImage)
