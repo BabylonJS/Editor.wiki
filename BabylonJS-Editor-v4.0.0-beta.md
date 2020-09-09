@@ -8,6 +8,10 @@ Documentation is still WIP and is available here: https://github.com/BabylonJS/E
   * Win32 - [download](http://editor.babylonjs.com/electron/4.0.0/BabylonJS%20Editor%20Setup%204.0.0-beta.6.exe)
   * MacOS - [download](http://editor.babylonjs.com/electron/4.0.0/BabylonJS%20Editor-4.0.0-beta.6.dmg)
   * Linux - [download](http://editor.babylonjs.com/electron/4.0.0/BabylonJS%20Editor-4.0.0-beta.6.AppImage)
+* **v4.0.0-beta.6**
+  * Win32 - [download](http://editor.babylonjs.com/electron/4.0.0/BabylonJS%20Editor%20Setup%204.0.0-beta.6.exe)
+  * MacOS - [download](http://editor.babylonjs.com/electron/4.0.0/BabylonJS%20Editor-4.0.0-beta.6.dmg)
+  * Linux - [download](http://editor.babylonjs.com/electron/4.0.0/BabylonJS%20Editor-4.0.0-beta.6.AppImage)
 
 * **v4.0.0-beta.5**
   * Win32 - [download](http://editor.babylonjs.com/electron/4.0.0/BabylonJS%20Editor%20Setup%204.0.0-beta.5.exe)
